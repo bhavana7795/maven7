@@ -1,0 +1,7 @@
+C:\Users\hp\IdeaProjects\maven\target\jenkins-demo-1.0-SNAPSHOT.jar  - name: Deploy Jar Using Anisble
+    hosts: localhost
+    tasks:
+    - name: copy jar file
+      copy:
+         src: target/jenkins-demo-1.0-SNAPSHOT.jar
+         dest: /mnt/c/Users/hp/IdeaProjects/maven/target\jenkins-demo-1.0-SNAPSHOT.jar
